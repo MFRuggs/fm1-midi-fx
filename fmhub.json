@@ -1,5 +1,5 @@
 {
-  "what": "MIDI effects for your sequencer: chance, stutter, in-key harmony, speed, grains, chaos, 8 long LFOs and a side-scrolling game that plays them. MIDI jack in, USB out. Needs a computer to pass notes to your synth.",
+  "what": "Turns the FM-1 into an effects box for your sequence: random drops, stutters, in-key harmony, speed changes, grains and chaos, moved by 8 LFOs up to 512 beats long. Or fly a moth to play them. Notes come in on the MIDI jack, leave over USB; needs a computer.",
   "author": "Mike Ruggirello",
   "displayname": "MIDI Moth",
   "kinds": ["other"],

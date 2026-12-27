@@ -7,6 +7,21 @@ leaves over USB. There is also a side-scrolling game, Moth Run, where how you fl
 
 ![Moth Run](docs/img/card.png)
 
+## What it does
+
+Play a sequence into the FM-1 and it changes it on the way to your synth, so one loop keeps turning into something else.
+
+- **Chance:** notes drop out, jump octaves or vary in loudness.
+- **Stutter and repeats:** notes roll, climb and fill.
+- **Harmony:** extra notes that stay in the key you choose.
+- **Time and speed:** swing, jitter, drag, and speeds from 1/16 to four times.
+- **Grains:** bits of your last notes sprayed back, or frozen.
+- **Chaos:** one knob (MASTER) to make it all less predictable.
+- **8 LFOs:** slow changes over as long as 512 beats.
+- **Moth Run:** a side-scroller where your flying plays the effects.
+
+It was made for a Korg Minilogue XD sequencing a Behringer Crave. Your settings can be saved, and the sequence stored in your sequencer is never touched.
+
 ## Before you install
 
 - **You need a computer.** The effects come out of the USB port to a computer, and a DAW passes them on to your
