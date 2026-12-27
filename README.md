@@ -1,5 +1,7 @@
 # MIDI Moth for the M-VAVE FM-1
 
+By Mike Ruggirello.
+
 Turns the FM-1 into a MIDI effects box. A sequence comes in on the 3.5 mm MIDI jack, goes through the effects, and
 leaves over USB. There is also a side-scrolling game, Moth Run, where how you fly plays the effects.
 

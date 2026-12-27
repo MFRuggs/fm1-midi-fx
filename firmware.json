@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "midimoth",
   "name": "MIDI Moth",
-  "author": "ruggs",
+  "author": "Mike Ruggirello",
   "license": "MPL-2.0",
   "tagline": "a MIDI effects box with a moth you fly to play the effects",
   "description": "MIDI effects for the sequence coming in on the MIDI jack, sent on over USB: chance, stutter, harmony, speed, grains, chaos, LFOs and a game.",
