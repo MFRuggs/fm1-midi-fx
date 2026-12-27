@@ -9,6 +9,8 @@ leaves over USB. There is also a side-scrolling game, Moth Run, where how you fl
 
 - **You need a computer.** The effects come out of the USB port to a computer, and a DAW passes them on to your
   synth. Plugging a synth straight into the FM-1 does not work in this version.
+- **Both flash chips are accepted in the code** (P25Q80 `0x856014` and UC25HQ80 `0xB36014`), though only one unit has
+  been tried.
 - **The FM-1's own synth is replaced** while this is installed. Save anything you want to keep first.
 - **Flashing is at your own risk.** This has been installed on one FM-1, from M-VAVE's V15. Installing it from another
   firmware, and going from it back to V15, have not been tested yet.
