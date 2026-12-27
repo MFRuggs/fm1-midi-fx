@@ -16,5 +16,5 @@ description = "MIDI effects for the sequence coming in on the MIDI jack, sent on
 tags = ["utility"]
 screenshot = "docs/img/card.png"
 credits = "Built on fm1-base by Charles Vestal and felucca-bsp, from Felucca by Leo Kuroshita."
-repo = "https://github.com/MFRuggs/fm1-midi-fx"
-install = "https://github.com/MFRuggs/fm1-midi-fx/releases"
+repo = "https://github.com/MFRuggs/midi-moth"
+install = "https://github.com/MFRuggs/midi-moth/releases"
