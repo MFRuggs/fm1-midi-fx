@@ -1,4 +1,4 @@
-# the new pages and controls: midifx_host tests/pages.txt build/host
+# the new pages and controls: midimoth_host tests/pages.txt build/host
 master 4096
 wait 600
 # the LFO button: its page, its other page, back

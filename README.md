@@ -1,4 +1,4 @@
-# MIDI FX for the M-VAVE FM-1
+# MIDI Moth for the M-VAVE FM-1
 
 Turns the FM-1 into a MIDI effects box. A sequence comes in on the 3.5 mm MIDI jack, goes through the effects, and
 leaves over USB. There is also a side-scrolling game, Moth Run, where how you fly plays the effects.
@@ -20,7 +20,7 @@ leaves over USB. There is also a side-scrolling game, Moth Run, where how you fl
     sequencer MIDI OUT -> DIN to 3.5 mm MIDI adapter -> FM-1 MIDI IN
     FM-1 USB -> computer (DAW) -> synth
 
-In the DAW, take MIDI from "MIDI FX FM-1", monitor it, and send it to your synth. Clock arrives on the jack too, so
+In the DAW, take MIDI from "MIDI Moth FM-1", monitor it, and send it to your synth. Clock arrives on the jack too, so
 the effects follow your sequencer's tempo.
 
 ## Controls

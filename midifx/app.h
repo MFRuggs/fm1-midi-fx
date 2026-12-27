@@ -1,12 +1,12 @@
 /* SPDX-License-Identifier: MPL-2.0 */
-/* MIDI FX for the M-VAVE FM-1: a box that sits between a sequencer and a mono synth. MIDI in on the 3.5 mm jack,
+/* MIDI Moth for the M-VAVE FM-1: a box that sits between a sequencer and a mono synth. MIDI in on the 3.5 mm jack,
  * processed (chance, octave jumps, stutter, harmony), out over USB (the port plays host to the synth).
  * Built on fm1-base's template. This header is the app's half of the contract with the platform. */
 #pragma once
 #include <stdint.h>
 #include "plat.h"
 
-#define APP_NAME "MIDI FX"
+#define APP_NAME "MIDI MOTH"
 #define APP_SPLASH_RGB RGB(72, 190, 242)
 #define APP_BLOCK 256u                   /* frames per audio block: 5.8 ms at 44.1 kHz */
 #define APP_TICK                         /* the effects run on the 1 kHz tick: stutters need finer time than a block */

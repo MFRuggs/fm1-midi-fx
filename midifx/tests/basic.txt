@@ -1,5 +1,5 @@
-# MIDI FX in the host simulator: tools/build.py midifx --host, then
-#   midifx/build/host/midifx_host midifx/tests/basic.txt midifx/build/host
+# MIDI Moth in the host simulator: tools/build.py midifx --host, then
+#   midifx/build/host/midimoth_host midifx/tests/basic.txt midifx/build/host
 master 4096
 wait 600
 shot boot.png

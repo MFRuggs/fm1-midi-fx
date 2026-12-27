@@ -1,5 +1,5 @@
 /* SPDX-License-Identifier: MPL-2.0 */
-/* MIDI FX: notes arrive on the TRS jack, go through the effects core (fxcore.c) and leave over USB, where the FM-1
+/* MIDI Moth: notes arrive on the TRS jack, go through the effects core (fxcore.c) and leave over USB, where the FM-1
  * plays host to the next synth. Harmony can sound on the FM-1's own voice (a small six-note one here) instead of,
  * or as well as, going out. Part of the unity build (device/unity.c, host/plat_host.c), after the platform. */
 #include "fastmath.h"

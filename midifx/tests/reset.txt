@@ -1,4 +1,4 @@
-# hold REC 5 s: defaults, saved: midifx_host tests/reset.txt build/host
+# hold REC 5 s: defaults, saved: midimoth_host tests/reset.txt build/host
 master 4096
 wait 600
 tap EDIT

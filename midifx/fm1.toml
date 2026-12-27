@@ -1,14 +1,15 @@
-# MIDI FX build settings (tools/build.py)
-name = "MIDIFX"
+# MIDI Moth build settings (tools/build.py)
+name = "MIDIMOTH"
+title = "MIDI Moth"
 id_prefix = "FM-1_41"
-usb_manufacturer = "fm1-midi-fx"
-usb_product = "MIDI FX FM-1"
+usb_manufacturer = "midi-moth"
+usb_product = "MIDI Moth FM-1"
 o2 = []
 words = "words.tsv"
 ble = false
 usb_host = true                # the USB port plays host to the next synth (the Crave), when the app asks
 companion = true
-tagline = "a MIDI effects box between a sequencer and a mono synth"
+tagline = "a MIDI effects box with a moth you fly to play the effects"
 licence = "MPL-2.0"
 author = "ruggs"
 description = "MIDI effects for the sequence coming in on the MIDI jack, sent on over USB: chance, stutter, harmony, speed, grains, chaos, LFOs and a game."

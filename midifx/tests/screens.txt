@@ -1,4 +1,4 @@
-# screenshots of each page: midifx_host tests/screens.txt build/host
+# screenshots of each page: midimoth_host tests/screens.txt build/host
 master 4096
 wait 600
 tap FX

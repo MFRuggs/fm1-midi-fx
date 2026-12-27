@@ -1,4 +1,4 @@
-# MOTH RUN: midifx_host tests/game.txt build/host
+# MOTH RUN: midimoth_host tests/game.txt build/host
 master 4096
 wait 600
 tap OCT+
