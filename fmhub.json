@@ -4,5 +4,6 @@
   "displayname": "MIDI Moth",
   "kinds": ["other"],
   "image": "docs/img/card.png",
-  "color": "#FFC34D"
+  "color": "#FFC34D",
+  "verify": "hub-738293e8"
 }
