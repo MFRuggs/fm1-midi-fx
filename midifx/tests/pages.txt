@@ -1,0 +1,114 @@
+# the new pages and controls: midifx_host tests/pages.txt build/host
+master 4096
+wait 600
+# the LFO button: its page, its other page, back
+tap LFO
+wait 30
+expect page 9
+tap LFO
+wait 30
+expect page 10
+tap LFO
+wait 30
+expect page 9
+# a 120-beat length on LFO 1 (the default is 32 beats, 3 steps below)
+expect lfo_rate 7
+turn K3 3
+wait 30
+expect lfo_rate 10
+shot lfo_a.png
+# PRESETS opens the grain screen; turned there it freezes and lets go
+turn PRESET 1
+wait 30
+expect page 12
+turn K1 10
+turn PRESET 1
+wait 30
+expect freeze 0
+midi TRS 90 3C 64
+wait 200
+midi TRS 80 3C 00
+wait 50
+turn PRESET 1
+wait 30
+expect freeze 1
+wait 900
+shot grain.png
+turn PRESET -1
+turn K1 -30
+wait 300
+expect freeze 0
+# K1 on the LFO page picks another LFO, which still has its own default
+tap LFO
+turn K1 2
+wait 30
+expect lfo_sel 2
+expect lfo_rate 7
+turn K3 7
+wait 30
+expect lfo_rate 14
+shot lfo_512.png
+# its target, on the other page
+tap LFO
+turn K2 1
+wait 30
+expect lfo_target 1
+shot lfo_b.png
+# the octave is on ALGORITHM from anywhere
+turn ALGO 4
+wait 30
+expect octave 3
+# SELECT steps through the pages: all of them, one more wraps to the first
+turn SELECT 1
+wait 30
+expect page 11
+turn SELECT 1
+wait 30
+expect page 12
+turn SELECT 1
+wait 30
+expect page 13
+turn SELECT 1
+wait 30
+expect page 0
+# the extra pages
+tap EDIT
+turn K1 6
+wait 30
+expect page 4
+expect swing 30
+shot page_time.png
+tap ARP
+wait 30
+expect page 5
+turn K1 3
+shot page_mono.png
+tap SEQ
+wait 30
+expect page 6
+shot page_dyn.png
+tap HOME
+wait 30
+expect page 8
+tap PLAY
+wait 30
+expect page 7
+shot page_repeats.png
+turn SELECT 1
+turn SELECT 1
+wait 30
+expect page 9
+turn SELECT -2
+wait 30
+expect page 7
+turn SELECT -7
+wait 30
+expect page 0
+# saved with its settings across a restart
+tap SAVE
+wait 100
+reboot
+wait 600
+expect octave 3
+expect swing 30
+expect lfo_target 1

@@ -1,0 +1,137 @@
+# hold REC 5 s: defaults, saved: midifx_host tests/reset.txt build/host
+master 4096
+wait 600
+tap EDIT
+turn K1 6
+wait 30
+expect swing 30
+turn ALGO 4
+tap SAVE
+wait 100
+# PLAY is the Repeats page
+tap PLAY
+wait 50
+expect page 7
+# a press let go before 3 s, but not short, does nothing
+press REC
+wait 2000
+release REC
+wait 100
+expect swing 30
+expect bypass 0
+# short presses starting on odd and even milliseconds
+wait 1
+press REC
+wait 200
+release REC
+wait 50
+expect swing 30
+expect bypass 1
+wait 2
+press REC
+wait 200
+release REC
+wait 50
+expect swing 30
+expect bypass 0
+wait 3
+press REC
+wait 200
+release REC
+wait 50
+expect swing 30
+expect bypass 1
+wait 4
+press REC
+wait 200
+release REC
+wait 50
+expect swing 30
+expect bypass 0
+wait 5
+press REC
+wait 200
+release REC
+wait 50
+expect swing 30
+expect bypass 1
+wait 7
+press REC
+wait 200
+release REC
+wait 50
+expect swing 30
+expect bypass 0
+wait 11
+press REC
+wait 200
+release REC
+wait 50
+expect swing 30
+expect bypass 1
+wait 13
+press REC
+wait 200
+release REC
+wait 50
+expect swing 30
+expect bypass 0
+# held
+press REC
+wait 2000
+shot reset_count.png
+wait 1500
+release REC
+wait 100
+expect swing 0
+expect octave 0
+expect page 0
+expect dirty 0
+reboot
+wait 600
+expect swing 0
+expect octave 0
+
+# after that restart there is nothing to bring back: set values, reset
+tap EDIT
+turn K1 6
+turn ALGO 4
+wait 30
+press REC
+wait 3500
+release REC
+wait 100
+expect swing 0
+expect octave 0
+# held again for 3 s: what was cleared comes back, and stays after a restart
+press REC
+wait 3500
+release REC
+wait 100
+expect swing 30
+expect octave 3
+expect dirty 0
+reboot
+wait 600
+expect swing 30
+expect octave 3
+# reset again; change something: the offer is over, REC held 3 s clears again
+press REC
+wait 3500
+release REC
+wait 100
+expect swing 0
+turn ALGO 1
+wait 30
+press REC
+wait 3500
+release REC
+wait 100
+expect swing 0
+expect octave 0
+# .. and that can be brought back in turn
+press REC
+wait 3500
+release REC
+wait 100
+expect octave 1

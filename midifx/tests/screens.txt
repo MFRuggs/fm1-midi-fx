@@ -1,0 +1,47 @@
+# screenshots of each page: midifx_host tests/screens.txt build/host
+master 4096
+wait 600
+tap FX
+turn K1 -6
+turn K3 8
+wait 50
+shot page_chance.png
+tap SEL
+turn K1 14
+turn K2 2
+wait 50
+shot page_stutter.png
+tap ENV
+turn K1 5
+turn K3 2
+wait 50
+shot page_harmony.png
+tap LFO
+turn K1 9
+turn K2 4
+wait 50
+shot page_key.png
+tap GLO
+wait 50
+shot menu_speed.png
+tap OCT-
+wait 50
+shot menu_chaos.png
+turn PRESET 1
+wait 30
+turn K1 12
+wait 30
+shot menu_grain.png
+# an LFO on the play chance, seen moving on its own page
+tap FX
+tap LFO
+turn K3 -20
+turn K3 4
+turn K4 20
+tap LFO
+turn K2 1
+tap FX
+wait 300
+shot live_a.png
+wait 700
+shot live_b.png

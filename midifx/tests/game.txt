@@ -1,0 +1,38 @@
+# MOTH RUN: midifx_host tests/game.txt build/host
+master 4096
+wait 600
+tap OCT+
+wait 100
+expect game 1
+# a low key flies low, a high key flies high
+tapkey 0
+wait 800
+expect zone 1
+shot game_low.png
+tapkey 26
+wait 800
+expect zone 2
+tapkey 13
+wait 800
+expect zone 0
+wait 5000
+shot game_mid.png
+tapkey 4
+wait 3000
+shot game_more.png
+tapkey 20
+wait 4000
+shot game_more2.png
+# a page button leaves it, and the effects go back
+tap FX
+wait 100
+expect game 0
+expect zone 0
+expect chance 100
+expect stut_pct 0
+tap OCT+
+wait 100
+expect game 1
+tap OCT+
+wait 100
+expect game 0

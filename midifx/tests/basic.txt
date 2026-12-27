@@ -1,0 +1,205 @@
+# MIDI FX in the host simulator: tools/build.py midifx --host, then
+#   midifx/build/host/midifx_host midifx/tests/basic.txt midifx/build/host
+master 4096
+wait 600
+shot boot.png
+# GLO: the speed page; again: between normal and a faster one
+tap GLO
+wait 50
+expect page 11
+expect speed 7
+expect host 0
+tap GLO
+wait 30
+expect speed 8
+turn K1 1
+wait 30
+expect speed 9
+shot speed.png
+tap GLO
+wait 30
+expect speed 7
+tap FX
+# a note from the sequencer on the jack passes straight through to the synth
+midi TRS 90 3C 64
+wait 20
+expect_out USB 90 3C 64
+midi TRS 80 3C 00
+wait 20
+expect_out USB 80 3C 00
+expect out_on 1
+expect out_off 1
+# a controller and a clock go on as they are
+midi TRS B0 4A 20
+wait 10
+expect_out USB B0 4A 20
+# chance: 0 plays nothing
+turn K1 -20
+wait 30
+expect chance 0
+midi TRS 90 3E 64
+wait 20
+midi TRS 80 3E 00
+wait 20
+expect out_on 1
+expect_no_out USB 90 3E 64
+turn K1 20
+wait 30
+expect chance 100
+# tempo from the clock, 20 ms apart: 125 bpm
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+midi TRS F8
+wait 18
+expect bpm10 >1235
+expect bpm10 <1265
+# stutter: always, 4 hits (the default), 1/16 at 125 bpm is 115 ms apart
+tap SEL
+wait 20
+expect page 1
+turn K1 20
+wait 30
+expect stut_pct 100
+midi TRS 90 40 64
+wait 20
+midi TRS 80 40 00
+wait 700
+expect out_on 5
+expect out_off 5
+# harmony: a triad on the FM-1's own voice (SEND TO turned from the default, OUT)
+turn K1 -20
+tap ENV
+wait 20
+expect page 2
+turn K4 -1
+turn K1 5
+wait 30
+expect harm_mode 5
+midi TRS 90 3C 64
+wait 300
+expect local_on 2
+expect out_on 6
+shot harmony.png
+wav harm.wav
+wait 200
+wavstop
+expect peak_db_min -40
+midi TRS 80 3C 00
+wait 100
+# bypass: the notes go through untouched, even with the effects set
+tap REC
+wait 20
+expect bypass 1
+midi TRS 90 43 50
+wait 20
+expect_out USB 90 43 50
+midi TRS 80 43 00
+wait 20
+expect_out USB 80 43 00
+tap REC
+# save, power cycle, settings back
+tap SAVE
+wait 30
+expect dirty 0
+reboot
+wait 600
+expect harm_mode 5
+expect host 0
+# OCT-: the chaos page; DROPS right up thins the line
+tap OCT-
+wait 30
+expect page 13
+turn K1 20
+turn K4 4
+wait 30
+expect chaos 100
+shot page_chaos.png
+turn K1 -20
+turn K4 -4
+wait 30
+expect chaos 0
+# MASTER: the chaos strength, on once turned
+expect amount -1
+master 2000
+wait 100
+expect amount 48
+shot master.png
+master 0
+wait 100
+expect amount 0

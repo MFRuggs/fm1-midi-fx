@@ -1,0 +1,18 @@
+# MIDI FX build settings (tools/build.py)
+name = "MIDIFX"
+id_prefix = "FM-1_41"
+usb_manufacturer = "fm1-midi-fx"
+usb_product = "MIDI FX FM-1"
+o2 = []
+words = "words.tsv"
+ble = false
+usb_host = true                # the USB port plays host to the next synth (the Crave), when the app asks
+companion = true
+tagline = "a MIDI effects box between a sequencer and a mono synth"
+licence = "MPL-2.0"
+author = "ruggs"
+description = "MIDI effects for the sequence coming in on the MIDI jack, sent on over USB: chance, stutter, harmony, speed, grains, chaos, LFOs and a game."
+tags = ["utility"]
+screenshot = "docs/img/card.png"
+credits = "Built on fm1-base by Charles Vestal and felucca-bsp, from Felucca by Leo Kuroshita."
+# repo and install (needed by `--release`): the project's own public addresses, once it has them

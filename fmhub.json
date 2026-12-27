@@ -1,0 +1,8 @@
+{
+  "what": "MIDI effects for your sequencer: chance, stutter, in-key harmony, speed, grains, chaos, 8 long LFOs and a side-scrolling game that plays them. MIDI jack in, USB out. Needs a computer to pass notes to your synth.",
+  "author": "ruggs",
+  "displayname": "MIDI FX",
+  "kinds": ["other"],
+  "image": "docs/img/card.png",
+  "color": "#FFC34D"
+}
