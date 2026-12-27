@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "midifx",
+  "name": "fm1-midi-fx",
+  "author": "ruggs",
+  "license": "MPL-2.0",
+  "tagline": "a MIDI effects box between a sequencer and a mono synth",
+  "description": "MIDI effects for the sequence coming in on the MIDI jack, sent on over USB: chance, stutter, harmony, speed, grains, chaos, LFOs and a game.",
+  "tags": ["utility"],
+  "install": "https://github.com/MFRuggs/fm1-midi-fx/releases",
+  "source": "https://github.com/MFRuggs/fm1-midi-fx",
+  "screenshot": "docs/img/card.png",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014", "B36014"],
+    "features": ["usb-audio-in", "usb-audio-out", "usb-midi-host", "screen-reader", "companion"]
+  },
+  "credits": "Built on fm1-base by Charles Vestal and felucca-bsp, from Felucca by Leo Kuroshita."
+}

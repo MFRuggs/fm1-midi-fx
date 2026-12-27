@@ -63,7 +63,7 @@ Install M-VAVE's own firmware again, or another one. If the FM-1 does not start,
 
 ## Build
 
-`tools/build.py midifx` (the firmware), `--host` (simulator), `--web` (browser). See [FM1-BASE.md](FM1-BASE.md) for the
+Clone with `git clone --recurse-submodules`. Then `tools/build.py midifx` (the firmware), `--host` (simulator), `--web` (browser). See [FM1-BASE.md](FM1-BASE.md) for the
 toolchain. The app is in [midifx/](midifx/).
 
 ## Credits and licence
